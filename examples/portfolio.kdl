@@ -1,0 +1,10 @@
+// Example global (site-side) config.
+site title="ysk-agent portfolio" lang="ja"
+
+// Dedicated-directory name: a configuration value, not hardcoded.
+pages-dir "showcase"
+
+// Well-known files auto-added to opted-in repos when present.
+doc "DESIGN.md" title="設計" slug="design" section="設計"
+doc "REPORT.md" title="レポート" slug="report" section="記録"
+doc "ARCHITECTURE.md" title="アーキテクチャ" slug="architecture" section="設計"

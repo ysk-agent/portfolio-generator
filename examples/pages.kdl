@@ -1,0 +1,14 @@
+// Example per-repository opt-in + curation file (repo root).
+site title="Example Project" category="Android" lang="ja" featured=#true
+// pages-dir "showcase"   // optional override of the global default
+
+section "概要" {
+    page "showcase/overview.md" slug="overview"
+}
+page "showcase/notes.md" section="記録" title="ノート"
+
+// Override a global doc rule for this repo:
+doc "DESIGN.md" title="設計メモ" slug="design" section="設計"
+
+// Opt out of a global doc:
+exclude "REPORT.md"

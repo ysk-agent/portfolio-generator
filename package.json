@@ -1,0 +1,1 @@
+{"bin":{"portfolio-generator":"src/cli.ts"},"description":"Static portfolio site generator driven by pages.kdl opt-in files in each repository","engines":{"node":">=22"},"name":"portfolio-generator","private":true,"scripts":{"build":"node src/cli.ts","test":"node --test test/"},"type":"module","version":"0.1.0"}
