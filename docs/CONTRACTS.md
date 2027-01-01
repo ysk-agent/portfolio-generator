@@ -81,3 +81,9 @@ are left as-is). Output is light-mode only: fixed light background, dark
 text, `color-scheme: light`. A `theme.css` beside the templates is copied to
 the output root and linked as `{{root}}theme.css` via the `{{root}}`
 placeholder (relative prefix to the output root).
+
+Drop rules fixed by implementation (Wave 2 error-case tests): duplicate slugs
+keep the first page in final order and drop later ones with a warning;
+`draft: true` frontmatter drops the page with a warning; an explicit `page`
+referencing a missing file is dropped with a warning. Malformed Markdown
+never drops a page by itself — it renders best-effort with raw HTML escaped.
